@@ -1,0 +1,10 @@
+.git
+.venv
+*.zip
+*.log
+.env
+uploads/*
+!uploads/.gitkeep
+!uploads/.htaccess
+!uploads/demo/
+!uploads/demo/*
